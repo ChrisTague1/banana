@@ -1,22 +1,16 @@
 {
     "ingredients": {
-        "Banana": [408, 74, 143],
-        "Egg": 92,
-        "Yogurt": 260,
-        "Vanilla": 26,
-        "Kodiak": 504,
-        "Cinnamon": 7,
-        "Salt": 4,
-        "Chocolate chips": [132, 21]
+        "Banana": 325,
+        "Egg": 54,
+        "Yogurt": 136,
+        "Vanilla": 11,
+        "Kodiak": 253,
+        "Chocolate chips": 106
     },
     "containers": [
         {
-            "starting": 2448,
-            "ending": 3200
-        },
-        {
-            "starting": 300,
-            "ending": 1066
+            "starting": 0,
+            "ending": 811
         }
     ]
 }
